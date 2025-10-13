@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<rinmod>
+	<reg>
+		<keys>
+			<nt>HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\</nt>
+			<w9x>HKEK_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\</w9x>
+		</keys>
+		<values>
+			<usr>RegisteredOwner</usr>
+			<org>RegisteredOrganization</org>
+		</values>
+	</reg>
+	<msgtbl>
+		<title>
+			<io>Data Updated</io>
+			<accerr>Insufficient Permissions</accerr>
+			<conf>Confirm Action</conf>
+			<version>Unoptimal Architecture</version>
+		</title>
+		<body>
+			<io>The requested action was completed successfully.</io>
+			<accerr>RegInfoMod will be started with all controls disabled, as it currently does not have the permissions required to write to system Registry values.</accerr>
+			<confcz>If you confirm this action, the contents of the above text fields will be replaced with their corresponding Registry Key values.
+Do you wish to proceed with this action?</confcz>
+			<confhklm>If you confirm this action, the contents of the above text fields will replace their corresponding Registry Key values.
+Do you wish to proceed with this action?</confhklm>
+			<conf52>One or more text fields have a character count greater than 52 characters.
+The "About Windows" dialog is only able to fit approximately 52 characters before the string is truncated.
+Do you still wish to retain these inputs?</conf52>
+			<version>This version of RegInfoMod is designed for x86-32 processors.
+While it is still possible to use this version on x86-64 processors, changes made using this program will only take effect in other 32-bit processes.
+To modify the 64-bit Registry, you should use the .net Framework 2.0 version instead.</version>
+		</body>
+	</msgtbl>
+	<redirect>https://github.com/smd89xx/reginfomod/releases</redirect> <!-- currently unused -->
+</rinmod>
